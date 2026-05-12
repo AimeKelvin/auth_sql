@@ -1,0 +1,8 @@
+CREATE DATABASE IF NOT EXISTS auth_template_db;
+USE auth_template_db;
+
+CREATE TABLE IF NOT EXISTS users (
+    UserId INT AUTO_INCREMENT PRIMARY KEY,
+    Username VARCHAR(100) NOT NULL UNIQUE,
+    Password VARCHAR(255) NOT NULL
+);
